@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Sip — Ireland's Student Coffee Culture Guide</title>
+  <meta name="description" content="First Sip is your student guide to Ireland's best coffee shops, brewing trends, and café culture. Discover hidden gems, read reviews, and find your perfect cup.">
+  <meta name="keywords" content="coffee Ireland, student coffee shops, Ireland cafés, specialty coffee, campus coffee, Irish coffee culture, best coffee near me">
+  <meta name="author" content="First Sip">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://firstsip.ie">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="First Sip — Student Coffee Culture Guide">
+  <meta property="og:description" content="Your student guide to Ireland's best coffee shops, brewing trends, and café culture.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://firstsip.ie">
+  <meta property="og:image" content="https://firstsip.ie/image.jpg">
+  <meta property="og:locale" content="en_IE">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="First Sip — Ireland's Student Coffee Culture Guide">
+  <meta name="twitter:description" content="Your student guide to Dublin's best coffee shops.">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "The First Sip",
+    "url": "https://firstsip.ie",
+    "description": "Ireland's premier student coffee culture guide",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The First Sip",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://firstsip.ie/Coffee Icon Blue.png"
+      }
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://firstsip.ie/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="Coffee Icon.png">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #000000;
+      font-family: 'Inter', sans-serif;
+    }
+
+ h2 {
+      background-color: #C1DBE8;
+      color: #64313E;
+      border-bottom: 1.5px dashed #64313E;
+      text-align: center;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      padding: 10px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 1rem 2rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid #C1DBE8;
+
+    }
+    .slideshow-wrapper {
+      text-align: center;
+      margin-top: 40px;
+      padding: 0 1rem;
+    }
+    #slide {
+      width: 100%;
+      max-width: 1000px;
+      height: auto;
+      border-radius: 20px;
+    }
+    .slide-btn {
+      background-color: #64313E;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      margin-top: 16px;
+      margin-right: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .slide-btn:hover {
+      background-color: #7a3b4a;
+    }
+    .intro-text {
+      text-align: center;
+      font-size: 16px;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    .featured-card {
+      background-color: #c1dbe8;
+      border-radius: 16px;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      padding: 30px;
+      font-family: 'Inter', sans-serif;
+    }
+    .featured-card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .featured-badge {
+      background-color: #64313E;
+      color: white;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .featured-card h3 {
+      font-size: 24px;
+      margin: 12px 0 6px;
+    }
+    .featured-card .location {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .featured-card p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: left;
+      margin-top: 50px;
+      background-color: #C1DBE8;
+      padding: 1rem 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .featured-card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <header>
+    <img src="Coffee Icon Blue.png" alt="The First Sip logo" height="60">
+    <h1 style="color: #64313E;"><i>The First Sip</i></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="coffeeshops.html" class="btn">Coffee Recs</a>
+    <a href="latesttrends.html">Latest Trends</a>
+    <a href="contactus.html" class="btn">Contact Us</a>
+  </nav>
+
+  <h2><i>What coffee should you get today?</i></h2>
+
+  <!-- Weather Widget -->
+  <div id="weather-widget" style="background: #F5E8EB; border-radius: 12px; padding: 1.2rem 1.5rem; max-width: 400px; margin: 2rem auto;">
+    <h3 style="color: #64313E; font-style: italic; font-size: 18px; margin-bottom: 0.5rem;">
+      Dublin Coffee Weather
+    </h3>
+    <div id="weather-content" style="font-size: 14px; color: #555;">Loading weather...</div>
+  </div>
+
+  <!-- FAQ Accordion -->
+  <section style="max-width: 1000; margin: 0 auto; padding: 2rem 1rem;">
+
+    <h2><i>Frequently Asked Questions</i></h2>
+
+    <div id="accordion">
+
+      <div class="acc-item open">
+        <button class="acc-trigger">
+          <div class="acc-trigger-left">
+            <div class="acc-icon">&#9749;</div>
+            <div>
+              <div class="acc-label">What is specialty coffee?</div>
+              <div class="acc-sublabel">The basics explained</div>
+            </div>
+          </div>
+          <span class="acc-arrow">&#8964;</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <p>Specialty coffee scores 80+ points on the SCA scale. It focuses on traceable origin, careful roasting, and precise brewing — the result is complex, naturally sweet flavours with no bitterness.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger">
+          <div class="acc-trigger-left">
+            <div class="acc-icon">&#128205;</div>
+            <div>
+              <div class="acc-label">Which Dublin area has the best cafés?</div>
+              <div class="acc-sublabel">Neighbourhood guide</div>
+            </div>
+          </div>
+          <span class="acc-arrow">&#8964;</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <p>Portobello and the Liberties are packed with indie gems. The city centre (Dame St, Capel St) has great quick stops. Ranelagh suits a relaxed afternoon, and Grand Canal Dock is ideal for the specialty scene.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger">
+          <div class="acc-trigger-left">
+            <div class="acc-icon">&#128336;</div>
+            <div>
+              <div class="acc-label">Best time to visit popular spots?</div>
+              <div class="acc-sublabel">Avoid the queues</div>
+            </div>
+          </div>
+          <span class="acc-arrow">&#8964;</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <p>Weekday mornings (7:30–9am) are quietest for top spots. Saturday brunch peaks 10am–1pm — arrive early or late. Most specialty cafés close by 5pm so plan afternoon visits before then.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger">
+          <div class="acc-trigger-left">
+            <div class="acc-icon">&#128187;</div>
+            <div>
+              <div class="acc-label">Which cafés are good for working?</div>
+              <div class="acc-sublabel">Wifi &amp; laptop-friendly spots</div>
+            </div>
+          </div>
+          <span class="acc-arrow">&#8964;</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <p>Two Pups, Clement &amp; Pekoe, and Network Café are all laptop-welcoming with reliable wifi. Avoid tiny specialty bars at peak times — baristas appreciate quick turnover at the counter.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <img src="Coffee Icon Blue.png" alt="The First Sip logo" height="80">
+  </footer>
+
+  <!-- Weather API Script -->
+  <script>
+    const weatherUrl = 'https://api.open-meteo.com/v1/forecast?latitude=53.3498&longitude=-6.2603&current=temperature_2m,relative_humidity_2m,weathercode&timezone=Europe/Dublin';
+
+    fetch(weatherUrl)
+      .then(res => res.json())
+      .then(data => {
+        const temp = Math.round(data.current.temperature_2m);
+        const humidity = data.current.relative_humidity_2m;
+        const code = data.current.weathercode;
+
+        let desc = 'Cloudy';
+        if (code === 0) desc = 'Clear skies';
+        else if (code <= 2) desc = 'Partly cloudy';
+        else if (code <= 48) desc = 'Foggy';
+        else if (code <= 67) desc = 'Rainy';
+        else if (code <= 77) desc = 'Snowy';
+        else if (code <= 99) desc = 'Stormy';
+
+        let suggestion = '';
+        if (code >= 51 && code <= 99) {
+          suggestion = 'Typical Dublin rain — duck into your nearest café for a flat white.';
+        } else if (temp < 8) {
+          suggestion = 'Freezing out there — the perfect excuse for a long black inside.';
+        } else if (temp < 14) {
+          suggestion = 'Chilly day — a flat white and a window seat sounds just right.';
+        } else {
+          suggestion = 'Not bad for Dublin! Grab an iced coffee and find a sunny spot.';
+        }
+
+        document.getElementById('weather-content').innerHTML = `
+          <div style="display:flex; align-items:baseline; gap:10px; margin-bottom:6px;">
+            <span style="font-size:36px; font-weight:700; color:#64313E;">${temp}°C</span>
+            <span style="color:#888;">${desc}</span>
+          </div>
+          <p style="color:#777; margin-bottom:4px;">Humidity: ${humidity}%</p>
+          <p style="margin-top:10px; font-style:italic; color:#64313E; border-top:1px solid #e8c8cf; padding-top:10px;">
+            ${suggestion}
+          </p>
+        `;
+      })
+      .catch(() => {
+        document.getElementById('weather-content').innerHTML =
+          "Weather unavailable right now — but it's probably raining in Dublin anyway.";
+      });
+  </script>
+
+  <!-- Accordion Script -->
+  <script>
+    document.getElementById('accordion').addEventListener('click', function(e) {
+      const trigger = e.target.closest('.acc-trigger');
+      if (!trigger) return;
+
+      const item = trigger.closest('.acc-item');
+      const isOpen = item.classList.contains('open');
+
+      document.querySelectorAll('.acc-item.open').forEach(function(i) {
+        i.classList.remove('open');
+      });
+
+      if (!isOpen) {
+        item.classList.add('open');
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+  

@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Sip — Ireland's Student Coffee Culture Guide</title>
+  <meta name="description" content="First Sip is your student guide to Ireland's best coffee shops, brewing trends, and café culture. Discover hidden gems, read reviews, and find your perfect cup.">
+  <meta name="keywords" content="coffee Ireland, student coffee shops, Ireland cafés, specialty coffee, campus coffee, Irish coffee culture, best coffee near me">
+  <meta name="author" content="First Sip">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://firstsip.ie">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="First Sip — Student Coffee Culture Guide">
+  <meta property="og:description" content="Your student guide to Ireland's best coffee shops, brewing trends, and café culture.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://firstsip.ie">
+  <meta property="og:image" content="https://firstsip.ie/image.jpg">
+  <meta property="og:locale" content="en_IE">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="First Sip — Ireland's Student Coffee Culture Guide">
+  <meta name="twitter:description" content="Your student guide to Dublin's best coffee shops.">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "The First Sip",
+    "url": "https://firstsip.ie",
+    "description": "Ireland's premier student coffee culture guide",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The First Sip",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://firstsip.ie/Coffee Icon Blue.png"
+      }
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://firstsip.ie/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="Coffee Icon.png">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #000000;
+      font-family: 'Inter', sans-serif;
+    }
+
+ h2 {
+      background-color: #C1DBE8;
+      color: #64313E;
+      border-bottom: 1.5px dashed #64313E;
+      text-align: center;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      padding: 10px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 1rem 2rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid #C1DBE8;
+
+    }
+    .slideshow-wrapper {
+      text-align: center;
+      margin-top: 40px;
+      padding: 0 1rem;
+    }
+    #slide {
+      width: 100%;
+      max-width: 1000px;
+      height: auto;
+      border-radius: 20px;
+    }
+    .slide-btn {
+      background-color: #64313E;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      margin-top: 16px;
+      margin-right: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .slide-btn:hover {
+      background-color: #7a3b4a;
+    }
+    .intro-text {
+      text-align: center;
+      font-size: 16px;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    .featured-card {
+      background-color: #c1dbe8;
+      border-radius: 16px;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      padding: 30px;
+      font-family: 'Inter', sans-serif;
+    }
+    .featured-card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .featured-badge {
+      background-color: #64313E;
+      color: white;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .featured-card h3 {
+      font-size: 24px;
+      margin: 12px 0 6px;
+    }
+    .featured-card .location {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .featured-card p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: left;
+      margin-top: 50px;
+      background-color: #C1DBE8;
+      padding: 1rem 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .featured-card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="Coffee Icon Blue.png" alt="The First Sip logo" height="60">
+    <h1 style="color: #64313E;"><i>The First Sip</i></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="coffeeshops.html" class="btn">Coffee Recs</a>
+    <a href="latesttrends.html">Latest Trends</a>
+    <a href="contactus.html" class="btn">Contact Us</a>
+  </nav>
+
+
+ <h2 style="text-align: center; color: #64313E; margin-bottom: 30px;"><i>About Us</i></h2>
+
+<div style="max-width: 700px; margin: 0 auto 40px; display: flex; align-items: stretch; gap: 24px;">
+  <img src="Coffee Icon.png" alt="The First Sip" style="width: 200px; border-radius: 30px; flex-shrink: 0;">
+  <div class="card" style="flex: 1;">
+    <p style="font-size: 15px; line-height: 1.8;">
+ The Student Square was founded by a group of college students who were tired of missing out on great events simply because they didn't know about them. We built a platform that puts every campus event in one place, making it easy for students to discover, share, and buy tickets without the hassle. We're run entirely by students, for students — and we're always looking for new events to feature.      
+    </p>
+  </div>
+</div>
+
+  <div style="text-align: center; margin-bottom: 40px;">
+    <p style="font-family: 'Inter', sans-serif; font-size: 20px; margin-bottom: 10px; color: #555;">Email us here:</p>
+    <a href="mailto:thefirstsip@gmail.com">thefirstsip@gmail.com</a>
+  </div>
+
+<h2 style="text-align: center; color: #64313E; margin-bottom: 30px;"><i>Contact Us</i></h2>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap');
+
+  .cf-wrap {
+    font-family: 'Lato', sans-serif;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+
+  .cf-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .cf-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    font-style: italic;
+    color: #64313E;
+    margin: 0 0 6px;
+  }
+
+  .cf-header p {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    margin: 0;
+    font-weight: 300;
+  }
+
+  .cf-divider {
+    width: 48px;
+    height: 2px;
+    background: #64313E;
+    margin: 12px auto 0;
+    border-radius: 2px;
+  }
+
+  .cf-card {
+    background: var(--color-background-primary);
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-lg);
+    padding: 2rem;
+  }
+
+  .cf-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .cf-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .cf-field.no-mb { margin-bottom: 0; }
+
+  .cf-field label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+  }
+
+  .cf-field label span.req {
+    color: #64313E;
+    margin-left: 2px;
+  }
+
+  .cf-field input,
+  .cf-field select,
+  .cf-field textarea {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: var(--color-text-primary);
+    background: var(--color-background-secondary);
+    border: 0.5px solid var(--color-border-secondary);
+    border-radius: var(--border-radius-md);
+    padding: 10px 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cf-field input:focus,
+  .cf-field select:focus,
+  .cf-field textarea:focus {
+    border-color: #64313E;
+    box-shadow: 0 0 0 3px rgba(100,49,62,0.12);
+  }
+
+  .cf-field textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.6;
+  }
+
+  .cf-field select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23888' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    cursor: pointer;
+  }
+
+  .cf-hint {
+    font-size: 11px;
+    color: var(--color-text-tertiary);
+    margin-top: 2px;
+  }
+
+  .cf-section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #64313E;
+    margin: 1.5rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cf-section-label::after {
+    content: '';
+    flex: 1;
+    height: 0.5px;
+    background: var(--color-border-tertiary);
+  }
+
+  .cf-checkbox-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .cf-checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--color-text-primary);
+    cursor: pointer;
+  }
+
+  .cf-checkbox-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+    accent-color: #64313E;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+  }
+
+  .cf-rating {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .cf-star {
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--color-border-secondary);
+    transition: color 0.15s;
+    user-select: none;
+    line-height: 1;
+  }
+
+  .cf-star.active { color: #64313E; }
+
+  .cf-newsletter {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+    background: var(--color-background-secondary);
+    border-radius: var(--border-radius-md);
+    margin-bottom: 20px;
+    cursor: pointer;
+  }
+
+  .cf-newsletter input {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+    margin-top: 1px;
+    accent-color: #64313E;
+    cursor: pointer;
+  }
+
+  .cf-newsletter-text {
+    font-size: 13px;
+    color: var(--color-text-primary);
+    line-height: 1.5;
+  }
+
+  .cf-newsletter-text small {
+    display: block;
+    color: var(--color-text-tertiary);
+    font-size: 11px;
+    margin-top: 2px;
+  }
+
+  .cf-submit {
+    width: 100%;
+    padding: 14px;
+    background: #64313E;
+    color: #fff;
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+  }
+
+  .cf-submit:hover { background: #7a3b4a; }
+  .cf-submit:active { transform: scale(0.99); }
+
+  .cf-success {
+    display: none;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .cf-success-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(100,49,62,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 22px;
+  }
+
+  .cf-success h3 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: #64313E;
+    margin: 0 0 8px;
+    font-weight: 400;
+  }
+
+  .cf-success p {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .cf-error {
+    font-size: 11px;
+    color: var(--color-text-danger);
+    display: none;
+    margin-top: 4px;
+  }
+
+  .cf-field.invalid input,
+  .cf-field.invalid select,
+  .cf-field.invalid textarea {
+    border-color: var(--color-border-danger);
+  }
+
+  .cf-field.invalid .cf-error { display: block; }
+
+  @media (max-width: 500px) {
+    .cf-row { grid-template-columns: 1fr; }
+    .cf-checkbox-group { grid-template-columns: 1fr; }
+  }
+</style>
+
+  <div class="cf-card">
+    <div id="cf-form-content">
+
+      <div class="cf-section-label">Your details</div>
+
+      <div class="cf-row">
+        <div class="cf-field no-mb" id="field-name">
+          <label>Name <span class="req">*</span></label>
+          <input type="text" id="inp-name" placeholder="Jane Murphy" autocomplete="name" />
+          <span class="cf-error">Please enter your name</span>
+        </div>
+        <div class="cf-field no-mb" id="field-email">
+          <label>Email <span class="req">*</span></label>
+          <input type="email" id="inp-email" placeholder="jane@example.com" autocomplete="email" />
+          <span class="cf-error">Please enter a valid email</span>
+        </div>
+      </div>
+
+      <div style="margin-bottom:16px;"></div>
+
+      <div class="cf-row">
+        <div class="cf-field no-mb">
+          <label>Phone</label>
+          <input type="tel" id="inp-phone" placeholder="+353 86 000 0000" autocomplete="tel" />
+        </div>
+        <div class="cf-field no-mb">
+          <label>How did you find us?</label>
+          <select id="inp-source">
+            <option value="">Select an option</option>
+            <option>Google search</option>
+            <option>Instagram</option>
+            <option>Friend recommendation</option>
+            <option>YouTube</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cf-section-label">Your enquiry</div>
+
+      <div class="cf-field" id="field-subject">
+        <label>Subject <span class="req">*</span></label>
+        <select id="inp-subject">
+          <option value="">Select a topic</option>
+          <option>Coffee shop recommendation</option>
+          <option>Collaboration or partnership</option>
+          <option>Press or media enquiry</option>
+          <option>Website feedback</option>
+          <option>Other</option>
+        </select>
+        <span class="cf-error">Please select a subject</span>
+      </div>
+
+      <div class="cf-field" id="field-message">
+        <label>Message <span class="req">*</span></label>
+        <textarea id="inp-message" placeholder="Tell us about your favourite Dublin coffee spot, or ask us anything..."></textarea>
+        <span class="cf-error">Please write a message</span>
+      </div>
+
+      <div class="cf-section-label">Your coffee taste</div>
+
+      <div class="cf-field">
+        <label>What are your coffee preferences? <span style="font-weight:300;text-transform:none;letter-spacing:0;">(tick all that apply)</span></label>
+      </div>
+      <div class="cf-checkbox-group">
+        <label class="cf-checkbox-item"><input type="checkbox" value="espresso" /> Espresso-based</label>
+        <label class="cf-checkbox-item"><input type="checkbox" value="filter" /> Filter / pour-over</label>
+        <label class="cf-checkbox-item"><input type="checkbox" value="specialty" /> Specialty roasters</label>
+        <label class="cf-checkbox-item"><input type="checkbox" value="oat" /> Plant-based milk</label>
+        <label class="cf-checkbox-item"><input type="checkbox" value="pastries" /> Pastries & food</label>
+        <label class="cf-checkbox-item"><input type="checkbox" value="wfh" /> Work-from-café vibes</label>
+      </div>
+
+      <div class="cf-field">
+        <label>How would you rate our recommendations?</label>
+        <div class="cf-rating" id="star-rating">
+          <span class="cf-star" data-v="1">&#9679;</span>
+          <span class="cf-star" data-v="2">&#9679;</span>
+          <span class="cf-star" data-v="3">&#9679;</span>
+          <span class="cf-star" data-v="4">&#9679;</span>
+          <span class="cf-star" data-v="5">&#9679;</span>
+        </div>
+        <span class="cf-hint" id="rating-hint">Click to rate</span>
+      </div>
+
+      <label class="cf-newsletter">
+        <input type="checkbox" id="inp-newsletter" />
+        <div class="cf-newsletter-text">
+          Subscribe to our Dublin coffee newsletter
+          <small>Monthly picks, café openings, and hidden gems — no spam, ever.</small>
+        </div>
+      </label>
+
+      <button class="cf-submit" onclick="submitForm()">Send Message</button>
+    </div>
+
+    <div class="cf-success" id="cf-success">
+      <div class="cf-success-icon">&#10003;</div>
+      <h3>Message sent!</h3>
+      <p>Thanks for getting in touch. We'll get back to you within 48 hours — in the meantime, go enjoy a flat white somewhere cosy.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  let rating = 0;
+  const labels = ['Terrible','Poor','Decent','Great','Amazing!'];
+
+  document.querySelectorAll('.cf-star').forEach(star => {
+    star.addEventListener('mouseover', () => highlight(+star.dataset.v));
+    star.addEventListener('mouseout', () => highlight(rating));
+    star.addEventListener('click', () => {
+      rating = +star.dataset.v;
+      highlight(rating);
+      document.getElementById('rating-hint').textContent = labels[rating - 1];
+    });
+  });
+
+  function highlight(n) {
+    document.querySelectorAll('.cf-star').forEach(s => {
+      s.classList.toggle('active', +s.dataset.v <= n);
+    });
+  }
+
+  function validate(id, fn) {
+    const field = document.getElementById('field-' + id);
+    const input = document.getElementById('inp-' + id);
+    if (!field || !input) return true;
+    const ok = fn(input.value.trim());
+    field.classList.toggle('invalid', !ok);
+    return ok;
+  }
+
+  function submitForm() {
+    const nameOk = validate('name', v => v.length > 0);
+    const emailOk = validate('email', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+    const subjectOk = validate('subject', v => v.length > 0);
+    const msgOk = validate('message', v => v.length > 5);
+
+    if (nameOk && emailOk && subjectOk && msgOk) {
+      document.getElementById('cf-form-content').style.display = 'none';
+      document.getElementById('cf-success').style.display = 'block';
+    }
+  }
+</script>
+
+ <footer style="text-align: left; margin-top: 50px; background-color: #C1DBE8">
+    <img src="Coffee Icon Blue.png" alt="The First Sip logo" height="80">
+  </footer>
+
+</body>
+</html>

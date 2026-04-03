@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Sip — Ireland's Student Coffee Culture Guide</title>
+  <meta name="description" content="First Sip is your student guide to Ireland's best coffee shops, brewing trends, and café culture. Discover hidden gems, read reviews, and find your perfect cup.">
+  <meta name="keywords" content="coffee Ireland, student coffee shops, Ireland cafés, specialty coffee, campus coffee, Irish coffee culture, best coffee near me">
+  <meta name="author" content="First Sip">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://firstsip.ie">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="First Sip — Student Coffee Culture Guide">
+  <meta property="og:description" content="Your student guide to Ireland's best coffee shops, brewing trends, and café culture.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://firstsip.ie">
+  <meta property="og:image" content="https://firstsip.ie/image.jpg">
+  <meta property="og:locale" content="en_IE">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="First Sip — Ireland's Student Coffee Culture Guide">
+  <meta name="twitter:description" content="Your student guide to Dublin's best coffee shops.">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "The First Sip",
+    "url": "https://firstsip.ie",
+    "description": "Ireland's premier student coffee culture guide",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The First Sip",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://firstsip.ie/Coffee Icon Blue.png"
+      }
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://firstsip.ie/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="Coffee Icon.png">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #000000;
+      font-family: 'Inter', sans-serif;
+    }
+
+ h2 {
+      background-color: #C1DBE8;
+      color: #64313E;
+      border-bottom: 1.5px dashed #64313E;
+      text-align: center;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      padding: 10px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 1rem 2rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid #C1DBE8;
+
+    }
+    .slideshow-wrapper {
+      text-align: center;
+      margin-top: 40px;
+      padding: 0 1rem;
+    }
+    #slide {
+      width: 100%;
+      max-width: 1000px;
+      height: auto;
+      border-radius: 20px;
+    }
+    .slide-btn {
+      background-color: #64313E;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      margin-top: 16px;
+      margin-right: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .slide-btn:hover {
+      background-color: #7a3b4a;
+    }
+    .intro-text {
+      text-align: center;
+      font-size: 16px;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    .featured-card {
+      background-color: #c1dbe8;
+      border-radius: 16px;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      padding: 30px;
+      font-family: 'Inter', sans-serif;
+    }
+    .featured-card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .featured-badge {
+      background-color: #64313E;
+      color: white;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .featured-card h3 {
+      font-size: 24px;
+      margin: 12px 0 6px;
+    }
+    .featured-card .location {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .featured-card p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: left;
+      margin-top: 50px;
+      background-color: #C1DBE8;
+      padding: 1rem 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .featured-card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Sip — Coffee Shop Recommendations</title>
+  <meta name="description" content="First Sip is your student guide to Ireland's best coffee shops, brewing trends, and café culture.">
+  <meta name="keywords" content="coffee Ireland, student coffee shops, Ireland cafés, specialty coffee, Irish coffee culture">
+  <meta name="author" content="First Sip">
+  <link rel="icon" type="image/png" href="Coffee Icon.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    body { background-color: #FFFFFF; color: #000000; }
+    h2 { background-color: #C1DBE8; color: #000000; border-bottom: 1.5px dashed #64313E; }
+
+.video-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+.video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+   @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+
+ <header>
+    <img src="Coffee Icon Blue.png" alt="The First Sip logo" height="60">
+    <h1 style="color: #64313E;"><i>The First Sip</i></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="coffeeshops.html" class="btn">Coffee Recs</a>
+    <a href="latesttrends.html">Latest Trends</a>
+    <a href="contactus.html" class="btn">Contact Us</a>
+  </nav>
+
+  <section class="video-section" id="about" aria-labelledby="video-title">
+    <h2 id="video-title"><i>Dublin Coffee Shop Recommendations</i></h2>
+    <div class="video-wrapper">
+      <iframe
+        src="https://www.youtube.com/embed/XokEO16AdKs"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+ <footer style="text-align: left; margin-top: 50px; background-color: #C1DBE8">
+    <img src="Coffee Icon Blue.png" alt="The First Sip logo" height="80">
+  </footer>
+
+  </style>
+</head>
+

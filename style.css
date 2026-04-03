@@ -1,0 +1,144 @@
+body {
+  background-color: #617891;
+}
+
+header {display: flex; align-items: center; gap: 12px; background-color: #C1DBE8; padding: 16px 24px;}
+
+
+h1 {font-size: 45px; margin: 0; font-family: "Fraunces", serif;}
+
+h2 {font-size: 30px; margin: 0; font-family: "Fraunces", serif;}
+
+.text-dark 
+{color: #000000;}
+
+.text-purple 
+{color: #64313E;}
+
+.text-blue
+{color: #C1DBE8;}
+
+
+nav {background-color: #64313E;
+      padding: 8px 32px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);}
+
+nav a {font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 8px 20px;
+      border-radius: 8px;}
+
+    nav a:hover { color: #64313E; background-color: #EDE9FE; }
+    nav a.btn { background-color: #C1DBE8; color: #64313E; }
+    nav a.btn:hover { color: #64313E; background-color: #EDE9FE;}
+
+.btn-featured {
+  display: inline-block;
+  background-color: #64313E;
+  color: #FFFFFF;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-featured:hover {
+  background-color: #64313E;
+}
+
+.center-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.acc-item {
+  border: 0.5px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.acc-trigger {
+  width: 100%;
+  background: #fff;
+  border: none;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.acc-trigger:hover {
+  background: #faf7f7;
+}
+
+.acc-trigger-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.acc-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #F5E8EB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.acc-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.acc-sublabel {
+  font-size: 11px;
+  color: #999;
+  margin-top: 1px;
+}
+
+.acc-arrow {
+  font-size: 18px;
+  color: #64313E;
+  transition: transform 0.3s;
+  display: inline-block;
+}
+
+.acc-item.open .acc-arrow {
+  transform: rotate(180deg);
+}
+
+.acc-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.acc-item.open .acc-body {
+  max-height: 300px;
+}
+
+.acc-inner {
+  padding: 0 16px 16px;
+}
+
+.acc-inner p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
